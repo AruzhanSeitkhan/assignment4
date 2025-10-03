@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>My Portfolio — Home</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+  <style>
+    .hero {
+      background: linear-gradient(90deg, #0d6efd33 0%, #6f42c133 100%);
+      border-radius: 12px;
+      padding: 40px;
+    }
+    .feature-icon { font-size: 28px; }
+    .project-thumb { height:160px; object-fit:cover; }
+  </style>
+</head>
+<body>
+  <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+    <div class="container">
+      <a class="navbar-brand" href="index.html">MyPortfolio</a>
+      <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#nav"><span class="navbar-toggler-icon"></span></button>
+      <div class="collapse navbar-collapse" id="nav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link active" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="projects.html">Projects</a></li>
+          <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main class="container my-5">
+    <div class="hero d-flex align-items-center gap-4 mb-5">
+      <div>
+        <h1 class="mb-2">Hi — I’m <strong>SEITKHANKYZY ARUZHAN</strong></h1>
+        <p class="lead">I build responsive websites and front-end interfaces using HTML, CSS, and Bootstrap.</p>
+        <p>
+          <a href="projects.html" class="btn btn-primary me-2"><i class="bi bi-layout-text-window-reverse me-1"></i> See Projects</a>
+          <a href="contact.html" class="btn btn-outline-secondary"><i class="bi bi-envelope me-1"></i> Contact Me</a>
+        </p>
+      </div>
+      <div class="text-end ms-auto d-none d-md-block" style="min-width:220px">
+
+        <img src="me.png" alt="avatar" class="img-fluid rounded-circle" style="width:160px;height:160px;object-fit:cover;">
+      </div>
+    </div>
+
+    <div class="row text-center mb-5">
+      <div class="col-md-4 mb-3">
+        <div class="card h-100 p-3">
+          <div class="card-body">
+            <div class="feature-icon text-primary mb-2"><i class="bi bi-phone"></i></div>
+            <h5>Responsive Design</h5>
+            <p class="small">Layouts that look great on mobile, tablet and desktop.</p>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-4 mb-3">
+        <div class="card h-100 p-3">
+          <div class="card-body">
+            <div class="feature-icon text-success mb-2"><i class="bi bi-code-slash"></i></div>
+            <h5>Clean Code</h5>
+            <p class="small">Semantic HTML, structured CSS and Bootstrap grid usage.</p>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-4 mb-3">
+        <div class="card h-100 p-3">
+          <div class="card-body">
+            <div class="feature-icon text-warning mb-2"><i class="bi bi-gear"></i></div>
+            <h5>Easy to Extend</h5>
+            <p class="small">Projects are ready for JS enhancements or backend integration.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <h3 class="mb-3">Recent Projects</h3>
+    <div class="row g-3">
+      <div class="col-md-4">
+        <div class="card">
+          <img src="tech.jpg" alt="tech store" class="project-thumb w-100">
+          <div class="card-body">
+            <h6 class="card-title">Tech Online Store</h6>
+            <p class="card-text small">HTML/CSS responsive shop with product cards and categories,products type.</p>
+            <a href="projects.html#tech-store" class="stretched-link"></a>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="card">
+          <img src="notes.jpg" alt="notes app" class="project-thumb w-100">
+          <div class="card-body">
+            <h6 class="card-title">Notes App</h6>
+            <p class="card-text small">A notes app that allows users to create, view, and delete notes in the browser. Built with HTML, CSS, and JavaScript.</p>
+            <a href="projects.html#weather-app" class="stretched-link"></a>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="card">
+          <img src="page.png" alt="portfolio" class="project-thumb w-100">
+          <div class="card-body">
+            <h6 class="card-title">Portfolio Page</h6>
+            <p class="card-text small">This page: Bootstrap + media queries for responsiveness.</p>
+            <a href="projects.html#portfolio-page" class="stretched-link"></a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="bg-dark text-white py-3">
+    <div class="container d-flex justify-content-between">
+      <div>&copy; 2025 SEITKHANKYZY ARUZHAN</div>
+      <div>
+        <a href="#" class="text-white me-2"><i class="bi bi-github"></i></a>
+        <a href="#" class="text-white"><i class="bi bi-linkedin"></i></a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
